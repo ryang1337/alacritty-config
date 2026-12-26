@@ -1,0 +1,23 @@
+[font]
+size=15.0
+
+[font.normal]
+family = "Comic Shanns Mono"
+style = "Regular"
+
+[font.bold]
+style = "Bold"
+
+[general]
+import = [
+  "~/.config/alacritty/themes/themes/kanagawa_wave.toml"
+]
+
+[terminal.shell]
+program = "/usr/bin/fish"
+args = ["--login"]
+
+[[keyboard.bindings]]
+key = "/"
+mods = "Control"
+chars = "\u001f"
